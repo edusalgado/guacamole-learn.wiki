@@ -1,0 +1,1 @@
+This page is used to document how to set your local machine to start working with the project
